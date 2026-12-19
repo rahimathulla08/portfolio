@@ -3,11 +3,6 @@
   <a href="https://rahimathulla08.vercel.app/" target="_blank">Rahimathulla.tech</a>
 </h2>
 
-<!-- Demo Image -->
-<!-- <div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
-</div> -->
-
 <br/>
 
 <div align="center">
@@ -27,7 +22,7 @@
 
 ---
 
-## TL;DR
+## TL DR
 
 You can fork this repo to modify and make changes of your own.  
 Please give proper credit by linking back to [rahimathulla08](https://github.com/rahimathulla08/Portfolio). Thanks!
